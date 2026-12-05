@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EN926-2 Investigation</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6f9;
+            color: #172534;
+        }
+
+        header {
+            background: #17324d;
+            color: white;
+            padding: 45px 20px;
+            text-align: center;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .reports {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .report-card {
+            display: block;
+            background: white;
+            color: #172534;
+            text-decoration: none;
+            padding: 25px;
+            border-radius: 10px;
+            border-left: 5px solid #1682c4;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .report-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.16);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .manufacturer {
+            color: #607385;
+            margin-bottom: 22px;
+        }
+
+        .open-report {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 10px 14px;
+            background: #1682c4;
+            color: white;
+            border-radius: 6px;
+        }
+
+        footer {
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 0 20px;
+            color: #687987;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>EN926-2 Investigation</h1>
+    <p>Interactive investigation reports</p>
+</header>
+
+<main>
+    <h2>Manoeuvre reports</h2>
+
+    <section class="reports">
+
+        <a class="report-card"
+           href="reports/Niviuk_Hook7_Mini_speed_proposal_EN_A/">
+            <h2>Mini speed proposal EN A</h2>
+            <p class="manufacturer">
+                Niviuk Hook 7 — 28 m² — PTV min
+            </p>
+            <span class="open-report">Open report →</span>
+        </a>
+
+        <a class="report-card"
+           href="reports/SOL_LT3_Mini_speed_proposal/">
+            <h2>Mini speed proposal</h2>
+            <p class="manufacturer">
+                SOL LT3 — XL — PTV min
+            </p>
+            <span class="open-report">Open report →</span>
+        </a>
+
+        <a class="report-card"
+           href="reports/Flymarket_Geronimo4_Mini_speed_Proposal/">
+            <h2>Mini speed proposal</h2>
+            <p class="manufacturer">
+                Flymarket Geronimo 4 — 24 m² — PTV max
+            </p>
+            <span class="open-report">Open report →</span>
+        </a>
+
+    </section>
+</main>
+
+<footer>
+    EN926-2 investigation
+</footer>
+
+</body>
+</html>

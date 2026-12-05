@@ -1,0 +1,42 @@
+{
+  "version": "1.2",
+  "created_at": "2026-12-04T15:32:37",
+  "report_name": "Mini speed proposal",
+  "comments": "EN C \nSize XL \nMINI weight",
+  "project": {
+    "manufacturer": "SOL",
+    "model": "LT3",
+    "size": "XL",
+    "weight_config": "min",
+    "root": "C:\\Users\\alexj\\code\\Flight_data_analyst\\FlightProjects\\SOL\\LT3\\XL\\min",
+    "flight_number": 1,
+    "flight_id": "Flight_001",
+    "flight_root": "C:\\Users\\alexj\\code\\Flight_data_analyst\\FlightProjects\\SOL\\LT3\\XL\\min\\Flight_001"
+  },
+  "video_start_s": 50.5,
+  "video_end_s": 92.0,
+  "duration_s": 41.5,
+  "offset_s": 746.0,
+  "sync_scale": 1.0,
+  "ground_offset_s": null,
+  "csv_start_s": 796.5,
+  "csv_end_s": 838.0,
+  "indicators": [
+    "IAS_kmh",
+    "Glide_ratio_GNSS",
+    "GNSS_vz_ms"
+  ],
+  "gps": {
+    "point_count": 11263,
+    "manoeuvre_point_count": 388,
+    "current_csv_t": 796.5,
+    "current_latitude": 46.411068,
+    "current_longitude": 6.932719
+  },
+  "files": {
+    "html": "index.html",
+    "video": "video.mp4",
+    "ground_video": null,
+    "data": "data.csv"
+  }
+}

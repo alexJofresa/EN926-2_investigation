@@ -1,0 +1,42 @@
+{
+  "version": "1.2",
+  "created_at": "2026-12-04T13:57:18",
+  "report_name": "Mini speed Proposal",
+  "comments": "",
+  "project": {
+    "manufacturer": "Flymarket",
+    "model": "Geronimo_4",
+    "size": "24_m2",
+    "weight_config": "Max",
+    "root": "C:\\Users\\alexj\\code\\Flight_data_analyst\\FlightProjects\\Flymarket\\Geronimo_4\\24_m2\\Max",
+    "flight_number": 1,
+    "flight_id": "Flight_001",
+    "flight_root": "C:\\Users\\alexj\\code\\Flight_data_analyst\\FlightProjects\\Flymarket\\Geronimo_4\\24_m2\\Max\\Flight_001"
+  },
+  "video_start_s": 40.5,
+  "video_end_s": 137.0,
+  "duration_s": 96.5,
+  "offset_s": 197.59692525863647,
+  "sync_scale": 1.0009562416883795,
+  "ground_offset_s": 54.0,
+  "csv_start_s": 238.13565304701584,
+  "csv_end_s": 334.7279303699445,
+  "indicators": [
+    "IAS_kmh",
+    "Glide_ratio_GNSS",
+    "GNSS_vz_ms"
+  ],
+  "gps": {
+    "point_count": 6597,
+    "manoeuvre_point_count": 935,
+    "current_csv_t": 238.13565304701584,
+    "current_latitude": 46.41032,
+    "current_longitude": 6.934514
+  },
+  "files": {
+    "html": "index.html",
+    "video": "video.mp4",
+    "ground_video": "ground_video.mp4",
+    "data": "data.csv"
+  }
+}

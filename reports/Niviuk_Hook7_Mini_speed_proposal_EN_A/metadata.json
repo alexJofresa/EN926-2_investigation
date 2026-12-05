@@ -1,0 +1,44 @@
+{
+  "version": "1.2",
+  "created_at": "2026-12-04T15:09:36",
+  "report_name": "Mini speed proposal ",
+  "comments": "Mini weight EN A",
+  "project": {
+    "manufacturer": "niviuk",
+    "model": "Hook7",
+    "size": "28m2",
+    "weight_config": "min",
+    "root": "C:\\Users\\alexj\\code\\Flight_data_analyst\\FlightProjects\\niviuk\\Hook7\\28m2\\min",
+    "flight_number": 1,
+    "flight_id": "Flight_001",
+    "flight_root": "C:\\Users\\alexj\\code\\Flight_data_analyst\\FlightProjects\\niviuk\\Hook7\\28m2\\min\\Flight_001"
+  },
+  "video_start_s": 5.5,
+  "video_end_s": 77.0,
+  "duration_s": 71.5,
+  "offset_s": 706.6,
+  "sync_scale": 1.0,
+  "ground_offset_s": null,
+  "csv_start_s": 712.1,
+  "csv_end_s": 783.6,
+  "indicators": [
+    "IAS_kmh",
+    "Glide_ratio_GNSS",
+    "pitch",
+    "roll",
+    "GNSS_vz_ms"
+  ],
+  "gps": {
+    "point_count": 7445,
+    "manoeuvre_point_count": 661,
+    "current_csv_t": 712.1,
+    "current_latitude": 46.404748,
+    "current_longitude": 6.924433
+  },
+  "files": {
+    "html": "index.html",
+    "video": "video.mp4",
+    "ground_video": null,
+    "data": "data.csv"
+  }
+}
